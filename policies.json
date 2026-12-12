@@ -1,0 +1,5 @@
+[
+  {"id": "TR-01", "title": "Hotel receipts", "text": "Submit an itemized hotel invoice within 14 days of the trip."},
+  {"id": "TR-02", "title": "Rail booking", "text": "Book standard class for domestic rail journeys."},
+  {"id": "TR-03", "title": "Airport transfers", "text": "Use public transit where available and retain the ticket."}
+]
